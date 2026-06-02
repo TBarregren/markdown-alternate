@@ -12,7 +12,7 @@ Expose WordPress posts and pages as clean Markdown via .md URLs, content negotia
 
 == Description ==
 
-**Note: This is a community-maintained fork.** It is based on [Markdown Alternate](https://github.com/ProgressPlanner/markdown-alternate) by Joost de Valk / Progress Planner and adds reviewed pull requests that had not yet been merged upstream. All credit for the original plugin belongs to the upstream authors. This build receives its updates from the fork at https://github.com/TBarregren/markdown-alternate, not from the original repository or WordPress.org.
+**Note: This is a community-maintained fork.** It is based on [Markdown Alternate](https://github.com/ProgressPlanner/markdown-alternate) by Joost de Valk / Progress Planner and adds reviewed pull requests that had not yet been merged upstream. All credit for the original plugin belongs to the upstream authors. This build receives its updates from the fork at https://github.com/Kntnt/markdown-alternate, not from the original repository or WordPress.org.
 
 Markdown Alternate gives your existing WordPress content a clean Markdown version without requiring editors to maintain a second format.
 
@@ -103,7 +103,7 @@ Yes. When Yoast SEO is active and generating `llms.txt`, Markdown Alternate can 
 == Changelog ==
 
 = 1.2.0 =
-Community-maintained fork release. Applies reviewed pull requests that were still open upstream and repoints updates to https://github.com/TBarregren/markdown-alternate.
+Community-maintained fork release. Applies reviewed pull requests that were still open upstream and repoints updates to https://github.com/Kntnt/markdown-alternate.
 
 * Fixed: `.md` URLs with non-ASCII slugs (å/ä/ö) now resolve instead of 404ing (upstream PR #39).
 * Fixed: `?format=markdown` now returns the static front page instead of the blog index (upstream PR #36).

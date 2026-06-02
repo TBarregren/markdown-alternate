@@ -1,8 +1,8 @@
 <?php
 /**
  * Plugin Name: Markdown Alternate
- * Plugin URI: https://github.com/TBarregren/markdown-alternate
- * Update URI: https://github.com/TBarregren/markdown-alternate
+ * Plugin URI: https://github.com/Kntnt/markdown-alternate
+ * Update URI: https://github.com/Kntnt/markdown-alternate
  * Description: Provides markdown versions of posts and pages via .md URLs. Community-maintained fork of the original plugin by Joost de Valk / Progress Planner.
  * Version: 1.2.0
  * Requires at least: 6.0

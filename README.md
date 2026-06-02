@@ -1,6 +1,6 @@
 # Markdown Alternate
 
-> **Fork notice.** This is a community-maintained fork of [`ProgressPlanner/markdown-alternate`](https://github.com/ProgressPlanner/markdown-alternate), originally created by [Joost de Valk](https://joost.blog) / [Progress Planner](https://progressplanner.com). It exists to apply reviewed pull requests that had not yet been merged upstream, and it delivers its own updates from this repository (`TBarregren/markdown-alternate`) rather than from the original. **All credit for the original plugin goes to the upstream authors and contributors.** Issues or pull requests that are not specific to this fork are best directed upstream.
+> **Fork notice.** This is a community-maintained fork of [`ProgressPlanner/markdown-alternate`](https://github.com/ProgressPlanner/markdown-alternate), originally created by [Joost de Valk](https://joost.blog) / [Progress Planner](https://progressplanner.com). It exists to apply reviewed pull requests that had not yet been merged upstream, and it delivers its own updates from this repository (`Kntnt/markdown-alternate`) rather than from the original. **All credit for the original plugin goes to the upstream authors and contributors.** Issues or pull requests that are not specific to this fork are best directed upstream.
 >
 > Pull requests applied on top of upstream `main` in this fork: [#39](https://github.com/ProgressPlanner/markdown-alternate/pull/39), [#36](https://github.com/ProgressPlanner/markdown-alternate/pull/36), [#31](https://github.com/ProgressPlanner/markdown-alternate/pull/31), [#29](https://github.com/ProgressPlanner/markdown-alternate/pull/29), [#26](https://github.com/ProgressPlanner/markdown-alternate/pull/26).
 
@@ -77,7 +77,7 @@ Post content converted to markdown...
 ### Development install
 
 ```bash
-git clone https://github.com/TBarregren/markdown-alternate.git
+git clone https://github.com/Kntnt/markdown-alternate.git
 cd markdown-alternate
 composer install
 ```
@@ -175,4 +175,4 @@ See [`LICENSE`](LICENSE) for details.
 
 Originally created by [Joost de Valk](https://joost.blog) and the [Progress Planner](https://progressplanner.com) team, along with the upstream contributors whose pull requests are applied here ([Filip Ilić](https://github.com/ilicfilip), [Marco Almeida / Webdados](https://github.com/webdados), and [Thomas Barregren](https://github.com/TBarregren)).
 
-This fork is maintained by [Thomas Barregren](https://github.com/TBarregren). It tracks the original plugin and applies reviewed, not-yet-merged upstream pull requests; see the fork notice at the top of this file.
+This fork is maintained by [Kntnt](https://github.com/Kntnt). It tracks the original plugin and applies reviewed, not-yet-merged upstream pull requests; see the fork notice at the top of this file.

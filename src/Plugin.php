@@ -64,7 +64,7 @@ class Plugin {
         // repository. The branch is pinned to 'main' because the update-checker
         // library defaults to 'master', which does not exist on this repository.
         $update_checker = PucFactory::buildUpdateChecker(
-            'https://github.com/TBarregren/markdown-alternate/',
+            'https://github.com/Kntnt/markdown-alternate/',
             MARKDOWN_ALTERNATE_FILE,
             'markdown-alternate'
         );
