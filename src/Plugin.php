@@ -60,11 +60,15 @@ class Plugin {
         $this->discovery = new AlternateLinkHandler();
         $this->discovery->register();
 
-        PucFactory::buildUpdateChecker(
-            'https://github.com/ProgressPlanner/markdown-alternate/',
+        // Deliver updates from this maintained fork instead of the upstream
+        // repository. The branch is pinned to 'main' because the update-checker
+        // library defaults to 'master', which does not exist on this repository.
+        $update_checker = PucFactory::buildUpdateChecker(
+            'https://github.com/TBarregren/markdown-alternate/',
             MARKDOWN_ALTERNATE_FILE,
             'markdown-alternate'
         );
+        $update_checker->setBranch('main');
 
         add_action( 'plugins_loaded', [ $this, 'register_integrations' ] );
     }

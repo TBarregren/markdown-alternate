@@ -4,13 +4,15 @@ Tags: markdown, llm, ai, content, api
 Requires at least: 6.0
 Tested up to: 6.7
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.2.0
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
 Expose WordPress posts and pages as clean Markdown via .md URLs, content negotiation, and a query parameter fallback.
 
 == Description ==
+
+**Note: This is a community-maintained fork.** It is based on [Markdown Alternate](https://github.com/ProgressPlanner/markdown-alternate) by Joost de Valk / Progress Planner and adds reviewed pull requests that had not yet been merged upstream. All credit for the original plugin belongs to the upstream authors. This build receives its updates from the fork at https://github.com/TBarregren/markdown-alternate, not from the original repository or WordPress.org.
 
 Markdown Alternate gives your existing WordPress content a clean Markdown version without requiring editors to maintain a second format.
 
@@ -99,6 +101,16 @@ The output includes converted post content plus front matter such as the title, 
 Yes. When Yoast SEO is active and generating `llms.txt`, Markdown Alternate can rewrite supported post URLs to their `.md` versions.
 
 == Changelog ==
+
+= 1.2.0 =
+Community-maintained fork release. Applies reviewed pull requests that were still open upstream and repoints updates to https://github.com/TBarregren/markdown-alternate.
+
+* Fixed: `.md` URLs with non-ASCII slugs (å/ä/ö) now resolve instead of 404ing (upstream PR #39).
+* Fixed: `?format=markdown` now returns the static front page instead of the blog index (upstream PR #36).
+* Fixed: the content-negotiation redirect is no longer stored by page caches and CDNs (upstream PR #31).
+* Added: front matter is now filterable by third-party plugins via the `markdown_alternate_frontmatter_*` filters (upstream PR #26).
+* Changed: simplified the Yoast SEO `llms.txt` integration by merging duplicate rewrite methods (upstream PR #29).
+* Changed: updates are now delivered from the maintained fork rather than the original repository.
 
 = 1.1.0 =
 * Added transient caching with a 24 hour default and post-modified validation
